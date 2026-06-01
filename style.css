@@ -1,0 +1,36 @@
+body{
+    background-color: black;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+}
+nav{
+    background-color: red;
+    width: fit-content;
+}
+.lista{
+    list-style: none;
+}
+.crazygames {
+    color: blue;
+    text-decoration: none;
+}
+.bvalorant {
+    color: orange;
+    text-decoration: none;
+}
+.jvalorant{
+    background-color: brown;
+    text-decoration: none;
+}
+.rvalorant{
+    background-color: aqua;
+    text-decoration: none;
+}
+.globo {
+    background-color: green;
+    text-decoration: none;
+}
